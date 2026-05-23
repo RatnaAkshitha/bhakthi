@@ -1,58 +1,156 @@
 import { useState } from "react"
 
 const devotionalData = {
-  "సోమవారం": [
-    {
-      title: "శివ భజనలు",
-      link: "https://youtu.be/-pytPFbaZG0?si=kUT6A5JsrHxL3BeZ"
-    },
-    {
-      title: "లింగాష్టకం",
-      link: "https://www.youtube.com/watch?v=Qdluuj-hRNM"
-    }
-  ],
 
-  "మంగళవారం": [
-    {
-      title: "హనుమాన్ చాలీసా",
-      link: "https://www.youtube.com/watch?v=AETFvQonfV8"
-    }
-  ],
+  "సోమవారం": {
+    playlist: "https://youtube.com/playlist?list=PLWy_-Y2NqVz8yWrHmNc0pedkY3JRBLsuQ&si=W7z9KF762mBnutma",
 
-  "బుధవారం": [
-    {
-      title: "గణేశ పాటలు",
-      link: "https://www.youtube.com/watch?v=6qJwNs37V9M"
-    }
-  ],
+    songs: [
+      {
+        title: "ఆదిత్య హృదయం",
+        link: "https://youtu.be/tVD-le4uYbw?si=Bm1HVkxDTVht85du"
+      },
+      {
+        title: "శివ చాలీసా",
+        link: "https://youtu.be/wRpwIbb76FA?si=bkhJpXRq_E6L0Dlv"
+      },
+      {
+        title: "లింగాష్టకం",
+        link: "https://youtu.be/2mD6AMM2jmI?si=p_o_yp-0ByJ09Yzo"
+      },
+      {
+        title: "కాలభైరవ అష్టకం",
+        link: "https://youtu.be/1Zq-4bmh798?si=bPHt3y-V7Z6htTkk"
+      }
+    ]
+  },
 
-  "గురువారం": [
-    {
-      title: "సాయి బాబా పాటలు",
-      link: "https://www.youtube.com/watch?v=R0s4nL6qS3Q"
-    }
-  ],
+  "మంగళవారం": {
+    playlist: "https://youtube.com/playlist?list=PLWy_-Y2NqVz_F0-A1X2ww_kVXJ3JHdXN4&si=uJjtk8WjYWeRwU0j",
 
-  "శుక్రవారం": [
-    {
-      title: "లక్ష్మీ దేవి పాటలు",
-      link: "https://www.youtube.com/watch?v=It2k9wVY4mE"
-    }
-  ],
+    songs: [
+      {
+        title: "ఆదిత్య హృదయం",
+        link: "https://youtu.be/tVD-le4uYbw?si=Bm1HVkxDTVht85du"
+      },
+      {
+        title: "శ్రీ అర్గళా స్తోత్రం",
+        link: "https://youtu.be/3oLgi7NJQOw?si=rM7GTAf_HtjHRwE2"
+      },
+      {
+        title: "శ్రీ దుర్గా ఆపదుద్ధార స్తోత్రమ్",
+        link: "https://youtu.be/N2zcAcpyYPA?si=mep0KCpyA13yhjRQ"
+      },
+      {
+        title: "హనుమాన్ చాలీసా",
+        link: "https://youtu.be/jqXebkYuAQc?si=_nA5eXPb_Rw3ug6H"
+      },
+      {
+        title: "దుర్గా సప్తశ్లోకి",
+        link: "https://youtu.be/So9k_LIxoLI?si=mdEoe77zlIy6j8Od"
+      }
+    ]
+  },
 
-  "శనివారం": [
-    {
-      title: "అయ్యప్ప స్వామి పాటలు",
-      link: "https://www.youtube.com/watch?v=0F5nJrM8G8I"
-    }
-  ],
+  "బుధవారం": {
+    playlist: "https://youtube.com/playlist?list=PLWy_-Y2NqVz-0EfaQu-5R7mvc7SkYBOe3&si=9ZcaXj2BkWwRMPrN",
 
-  "ఆదివారం": [
-    {
-      title: "సూర్య భగవాన్ పాటలు",
-      link: "https://www.youtube.com/watch?v=8ZK_S-46KwE"
-    }
-  ]
+    songs: [
+      {
+        title: "ఆదిత్య హృదయం",
+        link: "https://youtu.be/tVD-le4uYbw?si=Bm1HVkxDTVht85du"
+      },
+      {
+        title: "శ్రీ గణేశ చాలీసా",
+        link: "https://youtu.be/mULxjiwbu5s?si=KrRMJ8EAzcG4UlW1"
+      },
+      {
+        title: "విష్ణు సహస్రనామం",
+        link: "https://youtu.be/HeE_6Bpn39Y?si=OA368hA140MAVfna"
+      }
+    ]
+  },
+
+  "గురువారం": {
+    playlist: "https://youtube.com/playlist?list=PLWy_-Y2NqVz-m3L30kCvWIhj7TqC4ihjx&si=QrQv5N9PuLiFBlBB",
+
+    songs: [
+      {
+        title: "ఆదిత్య హృదయం",
+        link: "https://youtu.be/tVD-le4uYbw?si=Bm1HVkxDTVht85du"
+      },
+      {
+        title: "దక్షిణామూర్తి స్తోత్రం",
+        link: "https://youtu.be/cwyeiAVyJGk?si=6ifQAhyBmgJp_07_"
+      },
+      {
+        title: "లక్ష్మీ చాలీసా",
+        link: "https://youtu.be/ZRzSwuxCUbA?si=im1qaoMhwyOwWwnl"
+      }
+    ]
+  },
+
+  "శుక్రవారం": {
+    playlist: "https://youtube.com/playlist?list=PLWy_-Y2NqVz-6Z5WOkz6w3Y8XNvbHhDqX&si=2QcKW-Gi1kXWyiU7",
+
+    songs: [
+      {
+        title: "ఆదిత్య హృదయం",
+        link: "https://youtu.be/tVD-le4uYbw?si=Bm1HVkxDTVht85du"
+      },
+      {
+        title: "శ్రీ లలితా సహస్రనామ స్తోత్రం",
+        link: "https://youtu.be/agzj-co-Epc?si=J2KcjUk6ASn6cZok"
+      },
+      {
+        title: "శ్రీ సూత్కం స్తోత్రం",
+        link: "https://youtu.be/FAdfomgzMUw?si=rF0gAt4fkXDfHILW"
+      },
+      {
+        title: "లక్ష్మీ చాలీసా",
+        link: "https://youtu.be/ZRzSwuxCUbA?si=im1qaoMhwyOwWwnl"
+      }
+    ]
+  },
+
+  "శనివారం": {
+    playlist: "https://youtube.com/playlist?list=PLWy_-Y2NqVz_zIpZedyOh8SvoimqiFly3&si=5e5RvQpzpv2qOv-9",
+
+    songs: [
+      {
+        title: "ఆదిత్య హృదయం",
+        link: "https://youtu.be/tVD-le4uYbw?si=Bm1HVkxDTVht85du"
+      },
+      {
+        title: "శ్రీ లక్ష్మీ నృసింహ॥",
+        link: "https://youtu.be/QV2woisDPBM?si=59yJMM_JHLWwsYM_"
+      },
+      {
+        title: "విష్ణు సహస్రనామం",
+        link: "https://youtu.be/HeE_6Bpn39Y?si=xIPNCXSi7PhMg2BJ"
+      },
+      {
+        title: "గోవింద నామాలు",
+        link: "https://youtu.be/S0MCeBnxVgc?si=nnfgubFuxiS0dBg7"
+      }
+    ]
+  },
+
+  "ఆదివారం": {
+    playlist: "https://youtube.com/playlist?list=PLWy_-Y2NqVz_0bDKQIUm5l-hGDXlF5bIX&si=Uh44AzeD_OSX6SVL",
+
+    songs: [
+      {
+        title: "ఆదిత్య హృదయం",
+        link: "https://youtu.be/tVD-le4uYbw?si=Bm1HVkxDTVht85du"
+      },
+      {
+        title: "శ్రీ సూర్యాష్టకం",
+        link: "https://youtu.be/6Tes5NtN8pw?si=lMH4vb9HQf7heit2"
+      }
+    ]
+  }
+
 }
 
 function App() {
@@ -81,7 +179,6 @@ function App() {
 
       </div>
 
-      {/* Days Screen */}
       {!selectedDay ? (
 
         <div className="grid grid-cols-2 gap-5">
@@ -121,7 +218,6 @@ function App() {
 
       ) : (
 
-        /* Videos Screen */
         <div>
 
           <button
@@ -143,9 +239,36 @@ function App() {
             {selectedDay}
           </h2>
 
+          <div className="flex justify-center mb-8">
+
+            <a
+              href={devotionalData[selectedDay].playlist}
+              target="_blank"
+              rel="noreferrer"
+              className="
+                bg-gradient-to-r
+                from-orange-500
+                to-red-500
+                text-white
+                px-8
+                py-5
+                rounded-3xl
+                text-2xl
+                font-bold
+                shadow-xl
+                hover:scale-105
+                transition
+                duration-300
+              "
+            >
+              🔔 అన్ని పాటలు వినండి
+            </a>
+
+          </div>
+
           <div className="space-y-5">
 
-            {devotionalData[selectedDay].map((video, index) => (
+            {devotionalData[selectedDay].songs.map((video, index) => (
 
               <div
                 key={index}
